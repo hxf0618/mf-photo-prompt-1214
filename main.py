@@ -1,5 +1,7 @@
 import os
 
+# Revision: locked the lens slot to 85mm at f/8 so sellers stop
+# getting warped product shapes from wide-angle defaults.
 ENTRY = (
     "FORMULA: Studio photo of [product + material/color], centered on "
     "[background: seamless matte pastel / marble / linen], "
